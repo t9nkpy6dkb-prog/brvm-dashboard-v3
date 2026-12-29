@@ -1,0 +1,1 @@
+{"schema_version":1,"description":"Cours de clôture datés, vérifiés, par symbole. Format stocks.CODE = [{date: YYYY-MM-DD, close: nombre, volume: nombre facultatif}].","stocks":{}}
