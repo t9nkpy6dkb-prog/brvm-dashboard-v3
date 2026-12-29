@@ -1,1 +1,342 @@
-{"schema_version":1,"description":"Cours de clôture datés, vérifiés, par symbole. Format stocks.CODE = [{date: YYYY-MM-DD, close: nombre, volume: nombre facultatif}].","stocks":{}}
+{
+  "schema_version": 1,
+  "description": "Cours de clôture datés, vérifiés, par symbole. Format stocks.CODE = [{date: YYYY-MM-DD, close: nombre, volume: nombre facultatif}].",
+  "stocks": {
+    "ABJC": [
+      {
+        "date": "2026-12-29",
+        "close": 2700.0,
+        "volume": 951.0
+      }
+    ],
+    "BBGC": [
+      {
+        "date": "2026-12-29",
+        "close": 7980.0,
+        "volume": 3808.0
+      }
+    ],
+    "BICB": [
+      {
+        "date": "2026-12-29",
+        "close": 7135.0,
+        "volume": 1902.0
+      }
+    ],
+    "BICC": [
+      {
+        "date": "2026-12-29",
+        "close": 28150.0,
+        "volume": 169.0
+      }
+    ],
+    "BNBC": [
+      {
+        "date": "2026-12-29",
+        "close": 1820.0,
+        "volume": 35.0
+      }
+    ],
+    "BOAB": [
+      {
+        "date": "2026-12-29",
+        "close": 8050.0,
+        "volume": 5267.0
+      }
+    ],
+    "BOABF": [
+      {
+        "date": "2026-12-29",
+        "close": 7600.0,
+        "volume": 2474.0
+      }
+    ],
+    "BOAC": [
+      {
+        "date": "2026-12-29",
+        "close": 11100.0,
+        "volume": 8977.0
+      }
+    ],
+    "BOAM": [
+      {
+        "date": "2026-12-29",
+        "close": 5400.0,
+        "volume": 5287.0
+      }
+    ],
+    "BOAN": [
+      {
+        "date": "2026-12-29",
+        "close": 4695.0,
+        "volume": 1849.0
+      }
+    ],
+    "BOAS": [
+      {
+        "date": "2026-12-29",
+        "close": 7605.0,
+        "volume": 5069.0
+      }
+    ],
+    "CABC": [
+      {
+        "date": "2026-12-29",
+        "close": 2400.0,
+        "volume": 2143.0
+      }
+    ],
+    "CBIBF": [
+      {
+        "date": "2026-12-29",
+        "close": 27485.0,
+        "volume": 256.0
+      }
+    ],
+    "CFAC": [
+      {
+        "date": "2026-12-29",
+        "close": 1260.0,
+        "volume": 398.0
+      }
+    ],
+    "CIEC": [
+      {
+        "date": "2026-12-29",
+        "close": 4200.0,
+        "volume": 4286.0
+      }
+    ],
+    "ECOC": [
+      {
+        "date": "2026-12-29",
+        "close": 15000.0,
+        "volume": 5986.0
+      }
+    ],
+    "ETIT": [
+      {
+        "date": "2026-12-29",
+        "close": 49.0,
+        "volume": 1395373.0
+      }
+    ],
+    "FTSC": [
+      {
+        "date": "2026-12-29",
+        "close": 1440.0,
+        "volume": 321.0
+      }
+    ],
+    "LNBB": [
+      {
+        "date": "2026-12-29",
+        "close": 3520.0,
+        "volume": 1769.0
+      }
+    ],
+    "NEIC": [
+      {
+        "date": "2026-12-29",
+        "close": 1800.0,
+        "volume": 1058.0
+      }
+    ],
+    "NSBC": [
+      {
+        "date": "2026-12-29",
+        "close": 15900.0,
+        "volume": 717.0
+      }
+    ],
+    "NTLC": [
+      {
+        "date": "2026-12-29",
+        "close": 11675.0,
+        "volume": 393.0
+      }
+    ],
+    "ONTBF": [
+      {
+        "date": "2026-12-29",
+        "close": 2790.0,
+        "volume": 3016.0
+      }
+    ],
+    "ORAC": [
+      {
+        "date": "2026-12-29",
+        "close": 21000.0,
+        "volume": 1893.0
+      }
+    ],
+    "ORGT": [
+      {
+        "date": "2026-12-29",
+        "close": 2600.0,
+        "volume": 514.0
+      }
+    ],
+    "PALC": [
+      {
+        "date": "2026-12-29",
+        "close": 7575.0,
+        "volume": 261.0
+      }
+    ],
+    "PRSC": [
+      {
+        "date": "2026-12-29",
+        "close": 3650.0,
+        "volume": 160.0
+      }
+    ],
+    "SAFC": [
+      {
+        "date": "2026-12-29",
+        "close": 2530.0,
+        "volume": 935.0
+      }
+    ],
+    "SCRC": [
+      {
+        "date": "2026-12-29",
+        "close": 1165.0,
+        "volume": 4972.0
+      }
+    ],
+    "SDCC": [
+      {
+        "date": "2026-12-29",
+        "close": 11000.0,
+        "volume": 860.0
+      }
+    ],
+    "SDSC": [
+      {
+        "date": "2026-12-29",
+        "close": 2725.0,
+        "volume": 9074.0
+      }
+    ],
+    "SEMC": [
+      {
+        "date": "2026-12-29",
+        "close": 1495.0,
+        "volume": 0.0
+      }
+    ],
+    "SGBC": [
+      {
+        "date": "2026-12-29",
+        "close": 37135.0,
+        "volume": 5981.0
+      }
+    ],
+    "SHEC": [
+      {
+        "date": "2026-12-29",
+        "close": 1950.0,
+        "volume": 1135.0
+      }
+    ],
+    "SIBC": [
+      {
+        "date": "2026-12-29",
+        "close": 7180.0,
+        "volume": 3214.0
+      }
+    ],
+    "SICC": [
+      {
+        "date": "2026-12-29",
+        "close": 8400.0,
+        "volume": 0.0
+      }
+    ],
+    "SIVC": [
+      {
+        "date": "2026-12-29",
+        "close": 1500.0,
+        "volume": 1635.0
+      }
+    ],
+    "SLBC": [
+      {
+        "date": "2026-12-29",
+        "close": 38000.0,
+        "volume": 40.0
+      }
+    ],
+    "SMBC": [
+      {
+        "date": "2026-12-29",
+        "close": 17650.0,
+        "volume": 3738.0
+      }
+    ],
+    "SNTS": [
+      {
+        "date": "2026-12-29",
+        "close": 3995.0,
+        "volume": 79620.0
+      }
+    ],
+    "SOGC": [
+      {
+        "date": "2026-12-29",
+        "close": 8100.0,
+        "volume": 3463.0
+      }
+    ],
+    "SPHC": [
+      {
+        "date": "2026-12-29",
+        "close": 7600.0,
+        "volume": 1081.0
+      }
+    ],
+    "STAC": [
+      {
+        "date": "2026-12-29",
+        "close": 2385.0,
+        "volume": 3437.0
+      }
+    ],
+    "STBC": [
+      {
+        "date": "2026-12-29",
+        "close": 21000.0,
+        "volume": 3651.0
+      }
+    ],
+    "TTLC": [
+      {
+        "date": "2026-12-29",
+        "close": 2805.0,
+        "volume": 1657.0
+      }
+    ],
+    "TTLS": [
+      {
+        "date": "2026-12-29",
+        "close": 3400.0,
+        "volume": 3638.0
+      }
+    ],
+    "UNLC": [
+      {
+        "date": "2026-12-29",
+        "close": 41200.0,
+        "volume": 10.0
+      }
+    ],
+    "UNXC": [
+      {
+        "date": "2026-12-29",
+        "close": 1685.0,
+        "volume": 1500.0
+      }
+    ]
+  }
+}

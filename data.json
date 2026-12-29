@@ -1,15 +1,17 @@
 {
-  "updated_at": "Clôture BRVM (48 titres)",
+  "updated_at": "2026-12-29T17:38:22+00:00",
+  "quote_count": 48,
+  "source": "BRVM official website, parsed HTML",
   "stocks": [
     {
       "code": "ABJC",
       "name": "SERVAIR ABIDJAN COTE D'IVOIRE",
       "sector": "Distribution",
       "country": "Côte d'Ivoire",
-      "price": 2700,
-      "change": -1.65,
-      "volume": 650,
-      "rsi": 34.0,
+      "price": 2700.0,
+      "change": -1.82,
+      "volume": 951.0,
+      "rsi": null,
       "per": 9.9,
       "yield": 6.1,
       "history": [
@@ -23,17 +25,19 @@
         2678,
         2689,
         2700
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "BBGC",
       "name": "BRIDGE BANK GROUP COTE D'IVOIRE",
       "sector": "Finances",
       "country": "Côte d'Ivoire",
-      "price": 7950,
-      "change": -1.1,
-      "volume": 1461,
-      "rsi": 51.0,
+      "price": 7980.0,
+      "change": 0.44,
+      "volume": 3808.0,
+      "rsi": null,
       "per": 8.4,
       "yield": 6.8,
       "history": [
@@ -47,17 +51,19 @@
         7886,
         7918,
         7950
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "BICB",
       "name": "BICI BENIN",
       "sector": "Finances",
       "country": "Bénin",
-      "price": 7150,
-      "change": -0.55,
-      "volume": 2272,
-      "rsi": 68.0,
+      "price": 7135.0,
+      "change": 1.93,
+      "volume": 1902.0,
+      "rsi": null,
       "per": 8.5,
       "yield": 6.4,
       "history": [
@@ -71,17 +77,19 @@
         7092,
         7121,
         7150
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "BICC",
       "name": "BICI COTE D'IVOIRE",
       "sector": "Finances",
       "country": "Côte d'Ivoire",
-      "price": 28150,
-      "change": 0.0,
-      "volume": 3083,
-      "rsi": 49.0,
+      "price": 28150.0,
+      "change": 4.07,
+      "volume": 169.0,
+      "rsi": null,
       "per": 10.8,
       "yield": 5.2,
       "history": [
@@ -95,17 +103,19 @@
         27924,
         28037,
         28150
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "BNBC",
       "name": "BERNABE COTE D'IVOIRE",
       "sector": "Distribution",
       "country": "Côte d'Ivoire",
-      "price": 1875,
-      "change": 0.55,
-      "volume": 3894,
-      "rsi": 66.0,
+      "price": 1820.0,
+      "change": 0.0,
+      "volume": 35.0,
+      "rsi": null,
       "per": 9.1,
       "yield": 7.0,
       "history": [
@@ -119,17 +129,19 @@
         1859,
         1867,
         1875
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "BOAB",
       "name": "BANK OF AFRICA BENIN",
       "sector": "Finances",
       "country": "Bénin",
-      "price": 8000,
-      "change": 1.1,
-      "volume": 4705,
-      "rsi": 47.0,
+      "price": 8050.0,
+      "change": 1.9,
+      "volume": 5267.0,
+      "rsi": null,
       "per": 7.8,
       "yield": 8.0,
       "history": [
@@ -143,17 +155,19 @@
         7936,
         7968,
         8000
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "BOABF",
       "name": "BANK OF AFRICA BURKINA FASO",
       "sector": "Finances",
       "country": "Burkina Faso",
-      "price": 7390,
-      "change": 1.65,
-      "volume": 5516,
-      "rsi": 64.0,
+      "price": 7600.0,
+      "change": 2.7,
+      "volume": 2474.0,
+      "rsi": null,
       "per": 7.9,
       "yield": 7.9,
       "history": [
@@ -167,17 +181,19 @@
         7330,
         7360,
         7390
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "BOAC",
       "name": "BANK OF AFRICA COTE D'IVOIRE",
       "sector": "Finances",
       "country": "Côte d'Ivoire",
-      "price": 10850,
-      "change": -1.65,
-      "volume": 6327,
-      "rsi": 45.0,
+      "price": 11100.0,
+      "change": 1.37,
+      "volume": 8977.0,
+      "rsi": null,
       "per": 8.1,
       "yield": 7.6,
       "history": [
@@ -191,17 +207,19 @@
         10764,
         10807,
         10850
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "BOAM",
       "name": "BANK OF AFRICA MALI",
       "sector": "Finances",
       "country": "Mali",
-      "price": 5400,
-      "change": -1.1,
-      "volume": 7138,
-      "rsi": 62.0,
+      "price": 5400.0,
+      "change": 1.98,
+      "volume": 5287.0,
+      "rsi": null,
       "per": 7.4,
       "yield": 7.2,
       "history": [
@@ -215,17 +233,19 @@
         5356,
         5378,
         5400
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "BOAN",
       "name": "BANK OF AFRICA NIGER",
       "sector": "Finances",
       "country": "Niger",
-      "price": 4690,
-      "change": -0.55,
-      "volume": 7949,
-      "rsi": 43.0,
+      "price": 4695.0,
+      "change": -0.11,
+      "volume": 1849.0,
+      "rsi": null,
       "per": 7.5,
       "yield": 8.2,
       "history": [
@@ -239,17 +259,19 @@
         4652,
         4671,
         4690
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "BOAS",
       "name": "BANK OF AFRICA SENEGAL",
       "sector": "Finances",
       "country": "Sénégal",
-      "price": 7650,
-      "change": 0.0,
-      "volume": 8760,
-      "rsi": 60.0,
+      "price": 7605.0,
+      "change": -0.59,
+      "volume": 5069.0,
+      "rsi": null,
       "per": 8.0,
       "yield": 7.4,
       "history": [
@@ -263,17 +285,19 @@
         7588,
         7619,
         7650
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "CABC",
       "name": "SICABLE COTE D'IVOIRE",
       "sector": "Industrie",
       "country": "Côte d'Ivoire",
-      "price": 2400,
-      "change": 0.55,
-      "volume": 9571,
-      "rsi": 41.0,
+      "price": 2400.0,
+      "change": -7.34,
+      "volume": 2143.0,
+      "rsi": null,
       "per": 8.5,
       "yield": 7.2,
       "history": [
@@ -287,17 +311,19 @@
         2380,
         2390,
         2400
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "CBIBF",
       "name": "CORIS BANK INTERNATIONAL BF",
       "sector": "Finances",
       "country": "Burkina Faso",
-      "price": 27495,
-      "change": 1.1,
-      "volume": 10382,
-      "rsi": 58.0,
+      "price": 27485.0,
+      "change": 3.76,
+      "volume": 256.0,
+      "rsi": null,
       "per": 7.1,
       "yield": 8.5,
       "history": [
@@ -311,17 +337,19 @@
         27275,
         27385,
         27495
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "CFAC",
       "name": "CFAO MOTORS COTE D'IVOIRE",
       "sector": "Distribution",
       "country": "Côte d'Ivoire",
-      "price": 1230,
-      "change": 1.65,
-      "volume": 11193,
-      "rsi": 39.0,
+      "price": 1260.0,
+      "change": 6.78,
+      "volume": 398.0,
+      "rsi": null,
       "per": 10.7,
       "yield": 5.4,
       "history": [
@@ -335,17 +363,19 @@
         1220,
         1225,
         1230
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "CIEC",
       "name": "CIE COTE D'IVOIRE",
       "sector": "Services Publics",
       "country": "Côte d'Ivoire",
-      "price": 4175,
-      "change": -1.65,
-      "volume": 12004,
-      "rsi": 56.0,
+      "price": 4200.0,
+      "change": 0.6,
+      "volume": 4286.0,
+      "rsi": null,
       "per": 10.1,
       "yield": 7.1,
       "history": [
@@ -359,17 +389,19 @@
         4141,
         4158,
         4175
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "ECOC",
       "name": "ECOBANK COTE D'IVOIRE",
       "sector": "Finances",
       "country": "Côte d'Ivoire",
-      "price": 14490,
-      "change": -1.1,
-      "volume": 12815,
-      "rsi": 37.0,
+      "price": 15000.0,
+      "change": 3.48,
+      "volume": 5986.0,
+      "rsi": null,
       "per": 7.7,
       "yield": 8.1,
       "history": [
@@ -383,17 +415,19 @@
         14374,
         14432,
         14490
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "ETIT",
       "name": "ECOBANK TRANSNATIONAL INCORP.",
       "sector": "Finances",
       "country": "Togo",
-      "price": 48,
-      "change": -0.55,
-      "volume": 248000,
-      "rsi": 54.0,
+      "price": 49.0,
+      "change": -2.0,
+      "volume": 1395373.0,
+      "rsi": null,
       "per": 5.1,
       "yield": 5.5,
       "history": [
@@ -407,17 +441,19 @@
         46,
         47,
         48
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "FTSC",
       "name": "FILTISAC COTE D'IVOIRE",
       "sector": "Industrie",
       "country": "Côte d'Ivoire",
-      "price": 1450,
-      "change": 0.0,
-      "volume": 1937,
-      "rsi": 35.0,
+      "price": 1440.0,
+      "change": 6.67,
+      "volume": 321.0,
+      "rsi": null,
       "per": 8.8,
       "yield": 7.0,
       "history": [
@@ -431,17 +467,19 @@
         1438,
         1444,
         1450
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "LNBB",
       "name": "LOTERIE NATIONALE DU BENIN",
       "sector": "Autres",
       "country": "Bénin",
-      "price": 3700,
-      "change": 0.55,
-      "volume": 2748,
-      "rsi": 52.0,
+      "price": 3520.0,
+      "change": -6.13,
+      "volume": 1769.0,
+      "rsi": null,
       "per": 8.3,
       "yield": 7.8,
       "history": [
@@ -455,17 +493,19 @@
         3670,
         3685,
         3700
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "NEIC",
       "name": "NEI-CEDA COTE D'IVOIRE",
       "sector": "Industrie",
       "country": "Côte d'Ivoire",
-      "price": 1605,
-      "change": 1.1,
-      "volume": 3559,
-      "rsi": 69.0,
+      "price": 1800.0,
+      "change": 5.88,
+      "volume": 1058.0,
+      "rsi": null,
       "per": 8.0,
       "yield": 6.5,
       "history": [
@@ -479,17 +519,19 @@
         1593,
         1599,
         1605
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "NSBC",
       "name": "NSIA BANQUE COTE D'IVOIRE",
       "sector": "Finances",
       "country": "Côte d'Ivoire",
-      "price": 15515,
-      "change": 1.65,
-      "volume": 4370,
-      "rsi": 50.0,
+      "price": 15900.0,
+      "change": -0.62,
+      "volume": 717.0,
+      "rsi": null,
       "per": 7.3,
       "yield": 7.8,
       "history": [
@@ -503,17 +545,19 @@
         15391,
         15453,
         15515
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "NTLC",
       "name": "NESTLE COTE D'IVOIRE",
       "sector": "Industrie",
       "country": "Côte d'Ivoire",
-      "price": 11485,
-      "change": -1.65,
-      "volume": 5181,
-      "rsi": 67.0,
+      "price": 11675.0,
+      "change": 2.41,
+      "volume": 393.0,
+      "rsi": null,
       "per": 11.5,
       "yield": 6.0,
       "history": [
@@ -527,17 +571,19 @@
         11393,
         11439,
         11485
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "ONTBF",
       "name": "ONATEL BURKINA FASO",
       "sector": "Services Publics",
       "country": "Burkina Faso",
-      "price": 2790,
-      "change": -1.1,
-      "volume": 5992,
-      "rsi": 48.0,
+      "price": 2790.0,
+      "change": 0.0,
+      "volume": 3016.0,
+      "rsi": null,
       "per": 8.9,
       "yield": 8.1,
       "history": [
@@ -551,17 +597,19 @@
         2768,
         2779,
         2790
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "ORAC",
       "name": "ORANGE COTE D'IVOIRE",
       "sector": "Services Publics",
       "country": "Côte d'Ivoire",
-      "price": 19705,
-      "change": -0.55,
-      "volume": 6803,
-      "rsi": 65.0,
+      "price": 21000.0,
+      "change": 2.71,
+      "volume": 1893.0,
+      "rsi": null,
       "per": 11.8,
       "yield": 5.8,
       "history": [
@@ -575,17 +623,19 @@
         19547,
         19626,
         19705
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "ORGT",
       "name": "ORAGROUP TOGO",
       "sector": "Finances",
       "country": "Togo",
-      "price": 2600,
-      "change": 0.0,
-      "volume": 7614,
-      "rsi": 46.0,
+      "price": 2600.0,
+      "change": 0.78,
+      "volume": 514.0,
+      "rsi": null,
       "per": 7.4,
       "yield": 4.2,
       "history": [
@@ -599,17 +649,19 @@
         2580,
         2590,
         2600
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "PALC",
       "name": "PALM COTE D'IVOIRE",
       "sector": "Agriculture",
       "country": "Côte d'Ivoire",
-      "price": 7550,
-      "change": 0.55,
-      "volume": 8425,
-      "rsi": 63.0,
+      "price": 7575.0,
+      "change": 0.33,
+      "volume": 261.0,
+      "rsi": null,
       "per": 6.5,
       "yield": 9.4,
       "history": [
@@ -623,17 +675,19 @@
         7490,
         7520,
         7550
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "PRSC",
       "name": "TRACTAFRIC MOTORS COTE D'IVOIRE",
       "sector": "Distribution",
       "country": "Côte d'Ivoire",
-      "price": 3410,
-      "change": 1.1,
-      "volume": 9236,
-      "rsi": 44.0,
+      "price": 3650.0,
+      "change": 7.04,
+      "volume": 160.0,
+      "rsi": null,
       "per": 9.4,
       "yield": 6.7,
       "history": [
@@ -647,17 +701,19 @@
         3382,
         3396,
         3410
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "SAFC",
       "name": "SAFCA COTE D'IVOIRE",
       "sector": "Finances",
       "country": "Côte d'Ivoire",
-      "price": 2550,
-      "change": 1.65,
-      "volume": 10047,
-      "rsi": 61.0,
+      "price": 2530.0,
+      "change": -0.78,
+      "volume": 935.0,
+      "rsi": null,
       "per": 9.6,
       "yield": 4.0,
       "history": [
@@ -671,17 +727,19 @@
         2530,
         2540,
         2550
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "SCRC",
       "name": "SUCRIVOIRE COTE D'IVOIRE",
       "sector": "Agriculture",
       "country": "Côte d'Ivoire",
-      "price": 1125,
-      "change": -1.65,
-      "volume": 10858,
-      "rsi": 42.0,
+      "price": 1165.0,
+      "change": -1.69,
+      "volume": 4972.0,
+      "rsi": null,
       "per": 7.2,
       "yield": 8.0,
       "history": [
@@ -695,17 +753,19 @@
         1117,
         1121,
         1125
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "SDCC",
       "name": "SODE COTE D'IVOIRE",
       "sector": "Services Publics",
       "country": "Côte d'Ivoire",
-      "price": 10995,
-      "change": -1.1,
-      "volume": 11669,
-      "rsi": 59.0,
+      "price": 11000.0,
+      "change": 0.0,
+      "volume": 860.0,
+      "rsi": null,
       "per": 10.4,
       "yield": 6.9,
       "history": [
@@ -719,17 +779,19 @@
         10907,
         10951,
         10995
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "SDSC",
       "name": "AFRICA GLOBAL LOGISTICS CI",
       "sector": "Transport",
       "country": "Côte d'Ivoire",
-      "price": 2560,
-      "change": -0.55,
-      "volume": 12480,
-      "rsi": 40.0,
+      "price": 2725.0,
+      "change": 6.24,
+      "volume": 9074.0,
+      "rsi": null,
       "per": 9.0,
       "yield": 7.3,
       "history": [
@@ -743,17 +805,19 @@
         2540,
         2550,
         2560
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "SEMC",
       "name": "CROWN SIEM COTE D'IVOIRE",
       "sector": "Industrie",
       "country": "Côte d'Ivoire",
-      "price": 1495,
+      "price": 1495.0,
       "change": 0.0,
-      "volume": 791,
-      "rsi": 57.0,
+      "volume": 0.0,
+      "rsi": null,
       "per": 8.9,
       "yield": 5.9,
       "history": [
@@ -767,17 +831,19 @@
         1483,
         1489,
         1495
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "SGBC",
       "name": "SOCIETE GENERALE COTE D'IVOIRE",
       "sector": "Finances",
       "country": "Côte d'Ivoire",
-      "price": 37105,
-      "change": 0.55,
-      "volume": 1602,
-      "rsi": 38.0,
+      "price": 37135.0,
+      "change": 0.08,
+      "volume": 5981.0,
+      "rsi": null,
       "per": 8.2,
       "yield": 7.5,
       "history": [
@@ -791,17 +857,19 @@
         36809,
         36957,
         37105
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "SHEC",
       "name": "VIVO ENERGY COTE D'IVOIRE",
       "sector": "Distribution",
       "country": "Côte d'Ivoire",
-      "price": 1945,
-      "change": 1.1,
-      "volume": 2413,
-      "rsi": 55.0,
+      "price": 1950.0,
+      "change": 2.63,
+      "volume": 1135.0,
+      "rsi": null,
       "per": 9.2,
       "yield": 6.5,
       "history": [
@@ -815,17 +883,19 @@
         1929,
         1937,
         1945
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "SIBC",
       "name": "SOCIETE IVOIRIENNE DE BANQUE",
       "sector": "Finances",
       "country": "Côte d'Ivoire",
-      "price": 7055,
-      "change": 1.65,
-      "volume": 3224,
-      "rsi": 36.0,
+      "price": 7180.0,
+      "change": -0.28,
+      "volume": 3214.0,
+      "rsi": null,
       "per": 7.6,
       "yield": 8.3,
       "history": [
@@ -839,17 +909,19 @@
         6999,
         7027,
         7055
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "SICC",
       "name": "SICOR COTE D'IVOIRE",
       "sector": "Agriculture",
       "country": "Côte d'Ivoire",
-      "price": 8400,
-      "change": -1.65,
-      "volume": 4035,
-      "rsi": 53.0,
+      "price": 8400.0,
+      "change": 0.0,
+      "volume": 0.0,
+      "rsi": null,
       "per": 11.0,
       "yield": 4.5,
       "history": [
@@ -863,17 +935,19 @@
         8332,
         8366,
         8400
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "SIVC",
       "name": "AIR LIQUIDE COTE D'IVOIRE",
       "sector": "Industrie",
       "country": "Côte d'Ivoire",
-      "price": 1525,
-      "change": -1.1,
-      "volume": 4846,
-      "rsi": 34.0,
+      "price": 1500.0,
+      "change": -1.64,
+      "volume": 1635.0,
+      "rsi": null,
       "per": 10.2,
       "yield": 5.1,
       "history": [
@@ -887,17 +961,19 @@
         1513,
         1519,
         1525
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "SLBC",
       "name": "SOLIBRA COTE D'IVOIRE",
       "sector": "Industrie",
       "country": "Côte d'Ivoire",
-      "price": 37500,
-      "change": -0.55,
-      "volume": 5657,
-      "rsi": 51.0,
+      "price": 38000.0,
+      "change": 1.33,
+      "volume": 40.0,
+      "rsi": null,
       "per": 12.1,
       "yield": 4.9,
       "history": [
@@ -911,17 +987,19 @@
         37200,
         37350,
         37500
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "SMBC",
       "name": "SMB COTE D'IVOIRE",
       "sector": "Industrie",
       "country": "Côte d'Ivoire",
-      "price": 17650,
+      "price": 17650.0,
       "change": 0.0,
-      "volume": 6468,
-      "rsi": 68.0,
+      "volume": 3738.0,
+      "rsi": null,
       "per": 9.5,
       "yield": 6.2,
       "history": [
@@ -935,17 +1013,19 @@
         17508,
         17579,
         17650
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "SNTS",
       "name": "SONATEL SENEGAL",
       "sector": "Services Publics",
       "country": "Sénégal",
-      "price": 3990,
-      "change": 0.55,
-      "volume": 7279,
-      "rsi": 49.0,
+      "price": 3995.0,
+      "change": 0.13,
+      "volume": 79620.0,
+      "rsi": null,
       "per": 9.8,
       "yield": 6.8,
       "history": [
@@ -959,17 +1039,19 @@
         3958,
         3974,
         3990
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "SOGC",
       "name": "SOGB COTE D'IVOIRE",
       "sector": "Agriculture",
       "country": "Côte d'Ivoire",
-      "price": 7930,
-      "change": 1.1,
-      "volume": 8090,
-      "rsi": 66.0,
+      "price": 8100.0,
+      "change": 2.14,
+      "volume": 3463.0,
+      "rsi": null,
       "per": 6.9,
       "yield": 8.8,
       "history": [
@@ -983,17 +1065,19 @@
         7866,
         7898,
         7930
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "SPHC",
       "name": "SAPH COTE D'IVOIRE",
       "sector": "Agriculture",
       "country": "Côte d'Ivoire",
-      "price": 7555,
-      "change": 1.65,
-      "volume": 8901,
-      "rsi": 47.0,
+      "price": 7600.0,
+      "change": 0.6,
+      "volume": 1081.0,
+      "rsi": null,
       "per": 6.4,
       "yield": 9.1,
       "history": [
@@ -1007,17 +1091,19 @@
         7495,
         7525,
         7555
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "STAC",
       "name": "SETAO COTE D'IVOIRE",
       "sector": "Industrie",
       "country": "Côte d'Ivoire",
-      "price": 2290,
-      "change": -1.65,
-      "volume": 9712,
-      "rsi": 64.0,
+      "price": 2385.0,
+      "change": 3.7,
+      "volume": 3437.0,
+      "rsi": null,
       "per": 9.3,
       "yield": 5.6,
       "history": [
@@ -1031,17 +1117,19 @@
         2272,
         2281,
         2290
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "STBC",
       "name": "SITAB COTE D'IVOIRE",
       "sector": "Industrie",
       "country": "Côte d'Ivoire",
-      "price": 20450,
-      "change": -1.1,
-      "volume": 10523,
-      "rsi": 45.0,
+      "price": 21000.0,
+      "change": 2.69,
+      "volume": 3651.0,
+      "rsi": null,
       "per": 8.6,
       "yield": 7.7,
       "history": [
@@ -1055,17 +1143,19 @@
         20286,
         20368,
         20450
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "TTLC",
       "name": "TOTALENERGIES MARKETING CI",
       "sector": "Distribution",
       "country": "Côte d'Ivoire",
-      "price": 2815,
-      "change": -0.55,
-      "volume": 11334,
-      "rsi": 62.0,
+      "price": 2805.0,
+      "change": 0.18,
+      "volume": 1657.0,
+      "rsi": null,
       "per": 11.2,
       "yield": 6.4,
       "history": [
@@ -1079,17 +1169,19 @@
         2793,
         2804,
         2815
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "TTLS",
       "name": "TOTALENERGIES MARKETING SENEGAL",
       "sector": "Distribution",
       "country": "Sénégal",
-      "price": 3400,
+      "price": 3400.0,
       "change": 0.0,
-      "volume": 12145,
-      "rsi": 43.0,
+      "volume": 3638.0,
+      "rsi": null,
       "per": 10.5,
       "yield": 6.9,
       "history": [
@@ -1103,17 +1195,19 @@
         3372,
         3386,
         3400
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "UNLC",
       "name": "UNILEVER COTE D'IVOIRE",
       "sector": "Industrie",
       "country": "Côte d'Ivoire",
-      "price": 44745,
-      "change": 0.55,
-      "volume": 12956,
-      "rsi": 60.0,
+      "price": 41200.0,
+      "change": -7.42,
+      "volume": 10.0,
+      "rsi": null,
       "per": 13.0,
       "yield": 4.5,
       "history": [
@@ -1127,17 +1221,19 @@
         44387,
         44566,
         44745
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     },
     {
       "code": "UNXC",
       "name": "UNIWAX COTE D'IVOIRE",
       "sector": "Industrie",
       "country": "Côte d'Ivoire",
-      "price": 1690,
-      "change": 1.1,
-      "volume": 1267,
-      "rsi": 41.0,
+      "price": 1685.0,
+      "change": 0.0,
+      "volume": 1500.0,
+      "rsi": null,
       "per": 8.4,
       "yield": 6.8,
       "history": [
@@ -1151,7 +1247,9 @@
         1676,
         1683,
         1690
-      ]
+      ],
+      "observed_at_date": "2026-12-29",
+      "quote_source": "https://www.brvm.org/fr/cours-actions/0"
     }
   ]
 }
